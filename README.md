@@ -1,2 +1,0 @@
-# npmdepmgr
-npm dependency manager
